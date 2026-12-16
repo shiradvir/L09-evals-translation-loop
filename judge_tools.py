@@ -15,6 +15,8 @@ from model2vec import StaticModel
 from rapidfuzz.distance import Levenshtein
 
 
+_MODEL = None
+
 def _get_model():
     global _MODEL
     if _MODEL is None:
@@ -24,7 +26,6 @@ def _get_model():
 def compute_metrics(text_a: str, text_b: str) -> dict[str, float]:
     """Compute normalized Levenshtein similarity and cosine similarity/distance."""
     lev_sim = float(Levenshtein.normalized_similarity(text_a, text_b))
-    _MODEL = None
     embs = _get_model().encode([text_a, text_b])
     v1, v2 = embs[0], embs[1]
     denom = float(np.linalg.norm(v1) * np.linalg.norm(v2))

@@ -9,6 +9,4 @@
 
 Fail to reject H0: Version B is not significantly better than Version A on either metric.
 
-
-**Methodological Note:** The one-sided paired permutation test (10,000 sign flips) assumes symmetry of paired differences under \\$. Effect size is computed as paired Cohen's \ = \text{mean\_diff} / \text{sd\_diff}\$.
-
+**Methodological Note:** The one-sided paired permutation test (10,000 sign flips) assumes that paired differences are symmetric under the null hypothesis. Effect size is reported as paired Cohen's dz, calculated as mean(B-A) divided by the standard deviation of paired differences.
