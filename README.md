@@ -55,3 +55,13 @@ An isolated 3-step round-trip translation evaluation (`EN → FR → HE → EN`)
 
 ### Human Agreement Confusion Matrix | מטריצת בלבול
 ![Confusion Matrix](results/confusion.png)
+
+---
+
+## Reproducing the Experiment
+
+1. **Prerequisites & API Key:** Install `uv` (Python 3.11+) and set `GEMINI_API_KEY` in your environment.
+2. **Run Evaluation Loops:** `uv run run_loop.py --version A` and `uv run run_loop.py --version B`
+3. **Plot & Sample Human Labels:** `uv run plot.py` and `uv run sample_human.py`
+4. **Confusion Matrix & A/B Permutation Test:** `uv run confusion.py` and `uv run ab_test.py`
+
