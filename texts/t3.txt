@@ -1,0 +1,1 @@
+Rolling out a new enterprise resource planning platform is never a walk in the park. Last quarter, our IT department bit off more than it could chew and nearly missed the boat on data migration. Still, once the dust settled, the team pulled together, ironed out the kinks, and got the whole system firing on all cylinders.

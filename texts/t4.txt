@@ -1,0 +1,1 @@
+On March 14, 2024, Director Miriam Tal and Lead Architect Oren Paz reviewed the 18-month cloud migration roadmap. Although 3 server clusters were already decommissioned, the steering committee did not approve the Phase 2 budget of $1.8 million. Tal stated that the division never compromises on cybersecurity compliance before signing off on vendor contracts.
