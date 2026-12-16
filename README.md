@@ -50,8 +50,8 @@ An isolated 3-step round-trip translation evaluation (`EN → FR → HE → EN`)
 ### Noise Degradation Curve (Version A) | עקומת דעיכת רעש
 ![Noise Curve](results/noise-A.png)
 
-- **English:** `judge_score/5` drops sharply from 1.00 at 0% noise to 0.35–0.45 at 20–40% noise, while `cosine_sim` remains high (0.727–0.883), confirming that embedding similarity overestimates quality under input corruption.
-- **עברית:** ציון השופט (`judge_score/5`) צונח מ-1.00 ברעש 0% ל-0.35–0.45 ברעש 20–40%, בעוד `cosine_sim` נשאר גבוה (0.727–0.883)—הוכחה שדמיון וקטורי מפריז בהערכת האיכות תחת רעש.
+- **English:** `judge_score/5` drops sharply from 1.00 at 0% noise to 0.35–0.45 at 20–40% noise, while `cosine_sim` remains high (0.727–0.883), illustrating that embedding similarity overestimates quality under input corruption.
+- **עברית:** ציון השופט (`judge_score/5`) צונח מ-1.00 ברעש 0% ל-0.35–0.45 ברעש 20–40%, בעוד `cosine_sim` נשאר גבוה (0.727–0.883)—אינדיקציה שדמיון וקטורי מפריז בהערכת האיכות תחת רעש.
 
 ### Human Agreement Confusion Matrix | מטריצת בלבול
 ![Confusion Matrix](results/confusion.png)

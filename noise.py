@@ -15,7 +15,7 @@ def char_noise(text: str, level: float, seed: int) -> str:
             if op == "sub":
                 pool = string.ascii_lowercase if ch.isalpha() else string.digits
                 out.append(rng.choice(pool))
-            elif op == "swap" and out:
+            elif op == "swap" and out and out[-1].isalnum():
                 out[-1], ch = ch, out[-1]
                 out.append(ch)
             # "drop" omits the character
