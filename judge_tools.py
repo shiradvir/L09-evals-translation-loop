@@ -1,4 +1,4 @@
-# /// script
+﻿# /// script
 # requires-python = ">=3.10"
 # dependencies = [
 #   "model2vec",
@@ -15,11 +15,17 @@ from model2vec import StaticModel
 from rapidfuzz.distance import Levenshtein
 
 
+def _get_model():
+    global _MODEL
+    if _MODEL is None:
+        _MODEL = StaticModel.from_pretrained("minishlab/potion-base-8M")
+    return _MODEL
+
 def compute_metrics(text_a: str, text_b: str) -> dict[str, float]:
     """Compute normalized Levenshtein similarity and cosine similarity/distance."""
     lev_sim = float(Levenshtein.normalized_similarity(text_a, text_b))
-    model = StaticModel.from_pretrained("minishlab/potion-base-8M")
-    embs = model.encode([text_a, text_b])
+    _MODEL = None
+    embs = _get_model().encode([text_a, text_b])
     v1, v2 = embs[0], embs[1]
     denom = float(np.linalg.norm(v1) * np.linalg.norm(v2))
     cos_sim = float(np.dot(v1, v2) / denom) if denom > 0 else 0.0
@@ -44,3 +50,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+

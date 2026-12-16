@@ -1,4 +1,4 @@
-import argparse
+﻿import argparse
 import random
 import re
 import string
@@ -51,3 +51,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+

@@ -1,4 +1,4 @@
-# L08 Evals Summary
+﻿# L08 Evals Summary
 
 ## 1. Setup
 Evaluated an isolated 3-step round-trip translation pipeline (`EN → FR → HE → EN`) using `gemini-3.5-flash-lite` (`temperature=0.2`) across 4 Technology Management texts (`t1..t4`) and 5 input noise conditions (`none 0%`, `char 20%/40%`, `word 20%/40%`, seed 42; 20 runs per prompt version). Compared baseline prompt [A.csv](A.csv) against entity-checking prompt [B.csv](B.csv), visualized degradation in [noise-A.png](noise-A.png), validated metrics against human labels in [confusion.md](confusion.md), and tested significance in [ab.md](ab.md).
@@ -24,3 +24,4 @@ Evaluated an isolated 3-step round-trip translation pipeline (`EN → FR → HE 
 - **4 texts:** Small sample of ~60-word Technology Management passages limits domain generalization.
 - **10 human labels:** Confusion matrix is based on 10 sampled rows, giving wide confidence intervals.
 - **1 repeat:** Single run per `(text, noise, level)` with `temperature=0.2` does not capture generation variance.
+
